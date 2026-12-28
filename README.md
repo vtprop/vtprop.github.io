@@ -1,2 +1,2 @@
-# vteoprop-design.github.io
+# vtprop.github.io
 Vincent Teo property listings website
