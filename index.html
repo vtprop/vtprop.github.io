@@ -6,8 +6,6 @@
 <title>Industrial, Commercial &amp; Land for Sale and Rent · Vincent Teo, Esprit Estate Agent</title>
 <meta name="description" content="Industrial, commercial and land properties for sale and rent. Vincent Teo, Real Estate Negotiator REN 52442, Esprit Estate Agent Sdn Bhd E(1) 1448.">
 <link rel="icon" id="fav" href="">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f3ec;--card:#fff;--ink:#17201b;--mut:#66706a;--line:#e4ded2;--g:#173d2c;--g2:#245c43;--lime:#c6f432;--wa:#1f9d55}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -49,7 +47,7 @@ header{background:var(--g);color:#fff;position:sticky;top:0;z-index:5}
 .tt{font-weight:600}
 .specs{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:13px;color:var(--mut)}
 .specs b{color:var(--ink);font-weight:600}
-.id{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--mut);display:flex;justify-content:space-between}
+.id{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--mut);display:flex;justify-content:space-between}.vw+.id{margin-top:4px}
 .empty{grid-column:1/-1;padding:40px 20px;text-align:center;color:var(--mut);background:#fff;border:1px dashed var(--line);border-radius:18px;font-size:16px}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:48px}
 .why div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
@@ -105,6 +103,38 @@ html{scroll-behavior:smooth}
  .fab{display:inline-flex}
  .mb{padding:16px}
 }
+
+/* green look, same colours as the dashboard */
+@font-face{font-family:"Plus Jakarta Sans";src:url(jakarta.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{color-scheme:dark;--bg:#0B1A14;--card:#10271E;--ink:#F1F7F2;--mut:#B9CBBF;--line:#2F4A3E;--g:#C8F06B;--g2:#C8F06B;--lime:#C8F06B;--on:#12210A;--in:#1B3228}
+body{font-weight:500;background:#0B1A14}
+header{background:#0B1A14F2;border-bottom:1px solid var(--line)}
+.hero{background:linear-gradient(180deg,#0B1A1433,#0B1A14 98%),url(bg-city.jpg) 50% 0/cover;padding:64px 0 76px}
+.hero h1{font-size:52px;font-weight:800;color:#fff}.hero p{opacity:1;color:#DCE8E0;font-size:18px}
+.stats b{font-size:30px}.stats span{font-size:15px;opacity:1;color:var(--mut)}
+.bar{border:1px solid var(--line);box-shadow:0 14px 40px #0006;border-radius:22px}
+.chip,.bar select{background:var(--in);border-color:var(--line);color:var(--ink);font-size:15px;min-height:42px}
+.chip.on{background:var(--lime);border-color:var(--lime);color:var(--on)}.bar .cnt{font-size:15px}
+.card{border-radius:22px}.card:hover{box-shadow:0 14px 34px #0007;border-color:var(--lime)}
+.cov{background-color:#1B3228}
+.bdg span{color:var(--on);font-size:13.5px;padding:5px 12px}.bdg span.s{background:#0B1A14E0;color:#FFD98A}
+.pr{font-size:24px;font-weight:800;color:var(--lime)}.pr small{font-size:15px}
+.tt{font-size:17px}.specs{font-size:14.5px;gap:6px 14px}.id{font-size:14px}
+.btn{font-size:15px;min-height:44px}.btn.ln{color:var(--on)}.btn.wa{background:#1F8F4E}
+.vw{margin-top:auto;text-align:center;border:1px solid var(--lime);color:var(--lime);border-radius:99px;padding:10px;font-weight:700}
+.card:hover .vw{background:var(--lime);color:var(--on)}
+.empty,.why div,.contact{background:var(--card);border-color:var(--line)}.why p{font-size:15px}
+.owners{background:#17402F;border:1px solid #2F6B50}.owners p{opacity:1;color:#DCE8E0}.owners li{font-size:15px;background:#0B1A1466}
+.contact img.qr{background:#fff;padding:6px;border:0}.contact small{font-size:14px}
+footer{background:#081410;border-top:1px solid var(--line);font-size:14.5px}footer .disc{opacity:1;color:var(--mut);font-size:14px}
+.modal{background:#060f0bd0}.mbox{background:var(--card);border:1px solid var(--line)}
+.x{position:sticky;top:0;left:0;right:auto;width:100%;height:50px;border-radius:0;background:#17402F;color:#fff;border-bottom:1px solid var(--line);font:700 16px 'Plus Jakarta Sans',sans-serif;text-align:left;padding:0 18px;display:block;box-shadow:none}
+.mbox .bdg{left:auto;right:12px}.hl{background:var(--in);font-size:15px}table{font-size:15.5px}
+.mn a.cta{color:var(--on)}.mn a{font-size:15px}.hd .nm small{font-size:13px;opacity:1;color:var(--mut)}
+@media(max-width:700px){.hero{padding:34px 0 60px}.hero h1{font-size:34px}.hero p{font-size:16px}
+ .hd{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:8px}.mn{width:100%;gap:6px}.mn a,.mn a:not(.cta){display:block;flex:1;text-align:center;padding:9px 4px;font-size:14px;white-space:nowrap;background:var(--in)}.mn a.cta{background:var(--lime)}
+ .hd .sp{display:none}#listings,#owners,#contact{scroll-margin-top:122px}
+ .stats{gap:22px}.mbox .bdg{top:auto;bottom:12px;left:12px;right:auto}.pr{font-size:23px}.fab{box-shadow:0 6px 20px #0009}}
 </style>
 </head>
 <body>
@@ -173,7 +203,7 @@ html{scroll-behavior:smooth}
 
 <div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
 
-<script src="data.js?v=1798463707590"></script>
+<script src="data.js?v=1798465113021"></script>
 <script>
 const DATA=window.SITE_DATA||[];
 const PH=window.SITE_PH||{};
@@ -196,7 +226,7 @@ function stats(){
 }
 function card(l,i){
  const price=isSale(l)&&l.price?`${rm(l.price)}`:'';
- const rent=isRent(l)&&l.rent?`RM ${n0(l.rent)}<small> /month</small>`:'';
+ const rent=isRent(l)&&l.rent?`<span style="white-space:nowrap">RM ${n0(l.rent)}<small> /month</small></span>`:'';
  return `<article class="card" data-i="${i}" tabindex="0">
   <div class="cov" style="background-image:url('${img(l.photo)}')"><div class="bdg">${kindTxt(l).map(k=>`<span>${k}</span>`).join('')}${l.sample?'<span class="s">Sample</span>':''}</div></div>
   <div class="cb">
@@ -205,6 +235,7 @@ function card(l,i){
    <div class="specs">
     ${[['Tenure',fact(l,'Tenure').replace(/^Leasehold, expires (\d+).*/,'Leasehold to $1')],['Land',l.land?n0(l.land)+' sf':''],['Built-up',l.bu?n0(l.bu)+' sf':''],['Power',fact(l,'Power Supply')],['Ceiling',fact(l,'Ceiling Height').replace(/^Approximately /,'About ')],['Location',l.loc]].filter(r=>r[1]).map(r=>`<div>${r[0]} <b>${esc(r[1])}</b></div>`).join('')}
    </div>
+   <div class="vw">See full details</div>
    <div class="id"><span>Listing ID</span><span>${esc(l.id)}</span></div>
   </div></article>`;
 }
@@ -220,14 +251,14 @@ function render(){
 }
 function open_(i){
  const l=DATA[i];
- document.getElementById('mbox').innerHTML=`<button class="x" aria-label="Close" onclick="closeM()">×</button>
+ document.getElementById('mbox').innerHTML=`<button class="x" onclick="closeM()">‹ Back to listings</button>
   <div class="cov" style="background-image:url('${img(l.photo)}')"><div class="bdg">${kindTxt(l).map(k=>`<span>${k}</span>`).join('')}${l.sample?'<span class="s">Sample</span>':''}</div></div>
-  <div class="mb"><div style="color:var(--mut);font-size:13px">${esc(l.id)}${l.loc?' · '+esc(l.loc):''}</div>
+  <div class="mb"><div style="color:var(--mut);font-size:15px">${esc(l.id)}${l.loc?' · '+esc(l.loc):''}</div>
   <h2>${esc(l.title)}</h2>
   <table>${l.facts.map(f=>`<tr><td>${esc(f[0])}</td><td>${esc(f[1])}</td></tr>`).join('')}</table>
   ${l.hl?`<div class="hl">${esc(l.hl)}</div>`:''}
-  <div class="mact"><a class="btn wa" target="_blank" rel="noopener" href="${wa('Hi Vincent, I am interested in listing '+l.id+'. Please share more details.')}">WhatsApp about ${esc(l.id)}</a><a class="btn ln" href="tel:+60122489686">Call 012-248 9686</a></div>
-  <div style="font-size:12px;color:var(--mut);margin-top:14px">Vincent Teo · REN 52442 · Esprit Estate Agent Sdn Bhd · E(1) 1448</div>
+  <div class="mact"><a class="btn wa" target="_blank" rel="noopener" href="${wa('Hi Vincent, I am interested in listing '+l.id+'. Please share more details.')}">WhatsApp about ${esc(l.id)}</a><a class="btn ln" href="tel:+60122489686">Call 012-248 9686</a><button class="btn" style="background:var(--in);color:var(--ink)" onclick="closeM()">‹ Back to listings</button></div>
+  <div style="font-size:14px;color:var(--mut);margin-top:14px">Vincent Teo · REN 52442 · Esprit Estate Agent Sdn Bhd · E(1) 1448</div>
   </div>`;
  document.getElementById('modal').classList.add('on');document.body.style.overflow='hidden';
 }
