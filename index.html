@@ -1,275 +1,169 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Industrial, Commercial &amp; Land for Sale and Rent · Vincent Teo, Esprit Estate Agent</title>
-<meta name="description" content="Industrial, commercial and land properties for sale and rent. Vincent Teo, Real Estate Negotiator REN 52442, Esprit Estate Agent Sdn Bhd E(1) 1448.">
-<link rel="icon" id="fav" href="">
-<style>
-:root{--bg:#f6f3ec;--card:#fff;--ink:#17201b;--mut:#66706a;--line:#e4ded2;--g:#173d2c;--g2:#245c43;--lime:#c6f432;--wa:#1f9d55}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-header{background:var(--g);color:#fff;position:sticky;top:0;z-index:5}
-.hd{display:flex;align-items:center;gap:12px;height:64px}
-.hd img{width:36px;height:36px;border-radius:9px}
-.hd .nm{font-weight:700;font-size:16px;line-height:1.15}
-.hd .nm small{display:block;font-weight:500;font-size:12px;opacity:.75}
-.hd .sp{flex:1}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:10px 18px;font:600 14px inherit;font-family:inherit;cursor:pointer}
-.btn.wa{background:var(--wa);color:#fff}
-.btn.ln{background:var(--lime);color:var(--g)}
-.btn svg{width:18px;height:18px}
-.hero{background:var(--g);color:#fff;padding:36px 0 56px}
-.hero h1{font-size:40px;line-height:1.12;font-weight:700;max-width:680px;letter-spacing:-.5px}
-.hero h1 em{font-style:normal;color:var(--lime)}
-.hero p{opacity:.8;margin-top:12px;max-width:560px;font-size:16px}
-.stats{display:flex;gap:28px;margin-top:24px;flex-wrap:wrap}
-.stats b{display:block;font-size:24px;color:var(--lime)}
-.stats span{font-size:13px;opacity:.75}
-.bar{margin-top:-28px;background:var(--card);border-radius:16px;box-shadow:0 6px 24px rgba(23,61,44,.10);padding:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer;color:var(--ink)}
-.chip.on{background:var(--g);border-color:var(--g);color:#fff}
-.bar select{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:500 14px inherit;font-family:inherit;background:#fff;color:var(--ink)}
-.bar .cnt{margin-left:auto;color:var(--mut);font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:22px;margin:26px 0 48px}
-.card{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);cursor:pointer;transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(23,61,44,.12)}
-.cov{aspect-ratio:4/3;background:#dcd6c8 center/cover no-repeat;position:relative}
-.bdg{position:absolute;top:12px;left:12px;display:flex;gap:6px}
-.bdg span{background:var(--lime);color:var(--g);font-weight:700;font-size:12px;padding:4px 10px;border-radius:999px}
-.bdg span.s{background:#fff;color:#9a5b00}
-.cb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.pr{font-size:22px;font-weight:700;color:var(--g)}
-.pr small{font-size:13px;font-weight:500;color:var(--mut)}
-.tt{font-weight:600}
-.specs{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:13px;color:var(--mut)}
-.specs b{color:var(--ink);font-weight:600}
-.id{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);font-size:12px;color:var(--mut);display:flex;justify-content:space-between}.vw+.id{margin-top:4px}
-.empty{grid-column:1/-1;padding:40px 20px;text-align:center;color:var(--mut);background:#fff;border:1px dashed var(--line);border-radius:18px;font-size:16px}
-.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:48px}
-.why div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
-.why b{display:block;margin-bottom:4px}
-.why p{font-size:14px;color:var(--mut)}
-footer{background:var(--g);color:#e9efe9;padding:32px 0 90px;font-size:13px}
-footer .f{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
-footer b{color:#fff}
-footer .disc{opacity:.65;margin-top:18px;font-size:12px}
-.modal{position:fixed;inset:0;background:rgba(10,20,15,.55);display:none;align-items:center;justify-content:center;z-index:20;padding:20px}
-.modal.on{display:flex}
-.mbox{background:#fff;border-radius:20px;max-width:760px;width:100%;max-height:92vh;overflow:auto;position:relative}
-.mbox .cov{aspect-ratio:16/9}
-.x{position:absolute;top:12px;right:12px;z-index:2;background:#fff;border:0;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}
-.mb{padding:20px 24px 24px}
-.mb h2{font-size:22px;margin:4px 0 12px}
-table{width:100%;border-collapse:collapse;font-size:14px}
-td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
-td:first-child{color:var(--mut);width:42%}
-td:last-child{font-weight:600}
-.hl{background:var(--bg);border-radius:12px;padding:12px 14px;margin-top:14px;font-size:14px;white-space:pre-line}
-.mact{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
-.fab{position:fixed;right:18px;bottom:18px;z-index:10;display:none}
-.contact{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;gap:28px;align-items:center;margin-bottom:48px}
-.contact img.qr{width:170px;height:170px;border-radius:12px;border:1px solid var(--line);flex:none}
-.contact h3{font-size:22px;margin-bottom:6px}
-.contact p{color:var(--mut);margin-bottom:14px}
-.contact .acts{display:flex;gap:10px;flex-wrap:wrap}
-.contact small{display:block;color:var(--mut);margin-top:12px;font-size:12px}
-@media(max-width:700px){.contact{flex-direction:column;text-align:center;padding:22px}.contact .acts{justify-content:center}}
-.mn{display:flex;gap:6px;align-items:center}
-.mn a{padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px;color:#e9efe9}
-.mn a:hover{background:rgba(255,255,255,.08)}
-.mn a.cta{background:var(--lime);color:var(--g)}
-
-#listings,#owners,#contact{scroll-margin-top:80px}
-.owners{background:var(--g);color:#fff;border-radius:20px;padding:28px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin-bottom:24px;align-items:center}
-.owners h3{font-size:24px;line-height:1.2;margin-bottom:8px}
-.owners h3 em{font-style:normal;color:var(--lime)}
-.owners p{opacity:.8;margin-bottom:16px}
-.owners ul{list-style:none;display:grid;gap:10px}
-.owners li{background:rgba(255,255,255,.07);border-radius:12px;padding:12px 14px;font-size:14px}
-.owners li b{color:var(--lime);margin-right:6px}
-@media(max-width:700px){
- .mn a:not(.cta){display:none}
- .owners{grid-template-columns:1fr;padding:22px}
- .wrap{padding:0 16px}
- .hd .btn span{display:none}.hd .btn{padding:10px}
- .hero{padding:24px 0 48px}.hero h1{font-size:28px}
- .grid{grid-template-columns:1fr;gap:16px}
- .why{grid-template-columns:1fr}
- .bar .cnt{width:100%;margin:0}
- .fab{display:inline-flex}
- .mb{padding:16px}
-}
-
-/* green look, same colours as the dashboard */
-@font-face{font-family:"Plus Jakarta Sans";src:url(jakarta.woff2) format("woff2");font-weight:200 800;font-display:swap}
-:root{color-scheme:dark;--bg:#0B1A14;--card:#10271E;--ink:#F1F7F2;--mut:#B9CBBF;--line:#2F4A3E;--g:#C8F06B;--g2:#C8F06B;--lime:#C8F06B;--on:#12210A;--in:#1B3228}
-body{font-weight:500;background:#0B1A14}
-header{background:#0B1A14F2;border-bottom:1px solid var(--line)}
-.hero{background:linear-gradient(180deg,#0B1A1433,#0B1A14 98%),url(bg-city.jpg) 50% 0/cover;padding:64px 0 76px}
-.hero h1{font-size:52px;font-weight:800;color:#fff}.hero p{opacity:1;color:#DCE8E0;font-size:18px}
-.stats b{font-size:30px}.stats span{font-size:15px;opacity:1;color:var(--mut)}
-.bar{border:1px solid var(--line);box-shadow:0 14px 40px #0006;border-radius:22px}
-.chip,.bar select{background:var(--in);border-color:var(--line);color:var(--ink);font-size:15px;min-height:42px}
-.chip.on{background:var(--lime);border-color:var(--lime);color:var(--on)}.bar .cnt{font-size:15px}
-.card{border-radius:22px}.card:hover{box-shadow:0 14px 34px #0007;border-color:var(--lime)}
-.cov{background-color:#1B3228}
-.bdg span{color:var(--on);font-size:13.5px;padding:5px 12px}.bdg span.s{background:#0B1A14E0;color:#FFD98A}
-.pr{font-size:24px;font-weight:800;color:var(--lime)}.pr small{font-size:15px}
-.tt{font-size:17px}.specs{font-size:14.5px;gap:6px 14px}.id{font-size:14px}
-.btn{font-size:15px;min-height:44px}.btn.ln{color:var(--on)}.btn.wa{background:#1F8F4E}
-.vw{margin-top:auto;text-align:center;border:1px solid var(--lime);color:var(--lime);border-radius:99px;padding:10px;font-weight:700}
-.card:hover .vw{background:var(--lime);color:var(--on)}
-.empty,.why div,.contact{background:var(--card);border-color:var(--line)}.why p{font-size:15px}
-.owners{background:#17402F;border:1px solid #2F6B50}.owners p{opacity:1;color:#DCE8E0}.owners li{font-size:15px;background:#0B1A1466}
-.contact img.qr{background:#fff;padding:6px;border:0}.contact small{font-size:14px}
-footer{background:#081410;border-top:1px solid var(--line);font-size:14.5px}footer .disc{opacity:1;color:var(--mut);font-size:14px}
-.modal{background:#060f0bd0}.mbox{background:var(--card);border:1px solid var(--line)}
-.x{position:sticky;top:0;left:0;right:auto;width:100%;height:50px;border-radius:0;background:#17402F;color:#fff;border-bottom:1px solid var(--line);font:700 16px 'Plus Jakarta Sans',sans-serif;text-align:left;padding:0 18px;display:block;box-shadow:none}
-.mbox .bdg{left:auto;right:12px}.hl{background:var(--in);font-size:15px}table{font-size:15.5px}
-.mn a.cta{color:var(--on)}.mn a{font-size:15px}.hd .nm small{font-size:13px;opacity:1;color:var(--mut)}
-@media(max-width:700px){.hero{padding:34px 0 60px}.hero h1{font-size:34px}.hero p{font-size:16px}
- .hd{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:8px}.mn{width:100%;gap:6px}.mn a,.mn a:not(.cta){display:block;flex:1;text-align:center;padding:9px 4px;font-size:14px;white-space:nowrap;background:var(--in)}.mn a.cta{background:var(--lime)}
- .hd .sp{display:none}#listings,#owners,#contact{scroll-margin-top:122px}
- .stats{gap:22px}.mbox .bdg{top:auto;bottom:12px;left:12px;right:auto}.pr{font-size:23px}.fab{box-shadow:0 6px 20px #0009}}
-</style>
-</head>
-<body>
-<header><div class="wrap hd">
- <img src="logo.png" alt="">
- <div class="nm">Vincent Teo<small>Industrial · Commercial · Land</small></div>
- <div class="sp"></div>
- <nav class="mn"><a href="#listings">Listings</a><a href="#owners">Sell / Rent out</a><a href="#contact" class="cta">Contact</a></nav>
-</div></header>
-
-<section class="hero"><div class="wrap">
- <h1>Properties for <em>sale &amp; rent</em></h1>
- <p>Factories, warehouses, commercial and land, hand-picked and checked on the ground. Message me for the full details and a viewing.</p>
- <div class="stats" id="stats"></div>
-</div></section>
-
-<main class="wrap">
- <div id="listings"></div>
- <div class="bar" id="bar">
-  <button class="chip on" data-k="all">All</button>
-  <button class="chip" data-k="sale">For sale</button>
-  <button class="chip" data-k="rent">For rent</button>
-  <select id="sort" aria-label="Sort">
-   <option value="new">Newest</option><option value="plo">Price: low to high</option><option value="phi">Price: high to low</option><option value="land">Biggest land</option>
-  </select>
-  <div class="cnt" id="cnt"></div>
- </div>
- <div class="grid" id="grid"></div>
- <div class="why">
-  <div><b>Owner-direct listings</b><p>I work street by street with property owners, so you hear about units early.</p></div>
-  <div><b>Full fact sheet</b><p>Land, built-up, power, ceiling and floor loading for every unit, so you can shortlist fast.</p></div>
-  <div><b>Can't find your size?</b><p>Tell me your land, built-up, power and budget. I'll match you with what's coming up.</p></div>
- </div>
- <section class="owners" id="owners">
-  <div>
-   <h3>Selling or renting out your <em>factory, shop or land?</em></h3>
-   <p>I market your property to my buyer and tenant list, with a full fact sheet and professional photos. Your unit details stay private until a serious buyer or tenant is qualified.</p>
-   <a class="btn ln" id="owa" target="_blank" rel="noopener">List my property with Vincent</a>
-  </div>
-  <ul>
-   <li><b>1</b>Tell me the address, size and your asking price</li>
-   <li><b>2</b>I check recent transactions and advise on pricing</li>
-   <li><b>3</b>I prepare the fact sheet and market it to qualified buyers and tenants</li>
-  </ul>
- </section>
- <section class="contact" id="contact">
-  <img class="qr" src="wa-qr.png" alt="WhatsApp QR code for 012-248 9686">
-  <div>
-   <h3>For any enquiries, please do not hesitate to contact me.</h3>
-   <p>Scan the QR code to WhatsApp me, or tap a button below. I'll reply as soon as I can.</p>
-   <div class="acts"><a class="btn wa" id="cwa" target="_blank" rel="noopener">WhatsApp 012-248 9686</a><a class="btn ln" href="tel:+60122489686">Call me</a></div>
-   <small>Vincent Teo · Real Estate Negotiator · REN 52442 · Esprit Estate Agent Sdn Bhd · E(1) 1448</small>
-  </div>
- </section>
-</main>
-
-<footer><div class="wrap">
- <div class="f">
-  <div><b>Vincent Teo</b> · Real Estate Negotiator · REN 52442<br>012-248 9686</div>
-  <div><b>Esprit Estate Agent Sdn Bhd</b> (1036697-P) · E(1) 1448<br>No. 1 Jalan Pengguasa U1/53A, Temasya Glenmarie, 40150 Shah Alam · 03-5569 2778</div>
- </div>
- <div class="disc">All information is for reference only and subject to change, final contract and availability. Prices and sizes are approximate.</div>
-</div></footer>
-
-<a class="btn wa fab" id="fwa" target="_blank" rel="noopener">WhatsApp me</a>
-
-<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
-
-<script src="data.js?v=1798465237212"></script>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vincent Teo | Commercial and industrial real estate</title>
+<meta name="description" content="Factories, warehouses, shops, offices and land for sale and rent across the Klang Valley. Vincent Teo, Real Estate Negotiator REN 52442, Esprit Estate Agent Sdn Bhd E(1) 1448.">
+<link rel="icon" href="logo.png"><style>
+@font-face{font-family:G;src:url(g.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:PF;src:url(pf.woff2);font-weight:600;font-display:swap}
+:root{color-scheme:light;--ink:#161512;--pa:#f6f4ef;--mu:#6a665d;--ln:#dedacf;--w:#fff}
+*{box-sizing:border-box;margin:0}body{font:400 16px/1.55 G,sans-serif;color:var(--ink);background:var(--w);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover}h1,h2,h3{font-family:PF,Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:-.005em;text-wrap:balance}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.p{padding-left:72px;padding-right:72px}h2{font-size:48px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:8px;font-weight:600;background:var(--ink);color:#fff;white-space:nowrap}.btn.w{background:#fff;color:var(--ink)}
+.hero{position:relative;height:900px;overflow:hidden;color:#fff;background:#1d2430}.hero .im{position:absolute;left:0;top:84px;height:900px}.hero .im:first-child{top:0;height:984px}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#0a1222b8,#0a12228c 34%,#0a122200 60%)}
+header{position:absolute;z-index:5;left:0;right:0;top:0;display:flex;align-items:center;height:96px;gap:14px}header img{width:44px;height:44px;border-radius:10px}
+.nm{font-weight:600;font-size:17px;line-height:1.3}.nm small{display:block;font-weight:400;font-size:13px;opacity:.88}
+nav{margin-left:auto;display:flex;gap:36px;margin-right:36px;font-weight:500}header .btn{height:46px;padding:0 20px;font-size:15px}.menu{display:none}
+.tt{position:absolute;z-index:3;left:72px;top:118px}.tt h1{font-size:72px;line-height:1.08;white-space:nowrap}.tt p{margin-top:18px;font-size:20px;line-height:1.5;max-width:640px;text-wrap:balance}
+.sr{position:absolute;z-index:4;left:72px;right:72px;bottom:40px;background:#fff;color:var(--ink);border-radius:12px;display:grid;grid-template-columns:196px 1fr 1fr 1fr auto;align-items:center;padding:12px;box-shadow:0 24px 60px #0005}
+.tb{display:flex;background:var(--pa);border-radius:8px;padding:4px;margin-right:12px}.tb span{flex:1;text-align:center;padding:11px 0;border-radius:6px;font-weight:600;font-size:15px;color:var(--mu)}.tb .on{background:var(--ink);color:#fff}
+.f{padding:4px 22px;border-left:1px solid var(--ln);display:flex;justify-content:space-between;align-items:center;line-height:1.4}.f small{display:block;font-size:13px;color:var(--mu)}.f b{font-weight:600}
+.cr{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--ln)}.cr div{padding:34px 28px 34px 0}.cr div+div{border-left:1px solid var(--ln);padding-left:28px}.cr small{display:block;font-size:14px;color:var(--mu);margin-bottom:4px}.cr b{font-weight:600;font-size:17px}
+.li{padding-top:104px;padding-bottom:104px}.hd{display:flex;justify-content:space-between;align-items:end;margin-bottom:44px}.lk{font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:3px;white-space:nowrap}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.cd{border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}.ph{position:relative}.ph img{height:268px}.tg{position:absolute;left:14px;top:14px;display:flex;gap:6px}.tg span{padding:5px 11px;border-radius:6px;font-size:13px;font-weight:600;background:#fff}.tg .s{background:#161512d9;color:#fff}
+.bd{padding:24px 24px 22px;display:flex;flex-direction:column;flex:1}.bd h3{font-size:23px}.bd .lo{color:var(--mu);margin-top:5px}.bd dl{margin:20px 0}.bd dl div{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--ln);font-size:15px}dt{color:var(--mu)}dd{margin:0;font-weight:500}.pr{font-size:26px;font-weight:600;letter-spacing:-.025em;line-height:1.2;border-top:1px solid var(--ln);padding-top:20px;margin-top:auto}.pr small{display:block;font-size:15px;font-weight:400;letter-spacing:0;color:var(--mu);margin-top:4px;min-height:23px}.ft{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:13px;color:var(--mu)}.ft a{font-size:15px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--ink)}
+.ty{background:var(--pa);padding-top:104px;padding-bottom:104px}.ty h2{margin-bottom:44px}.t3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.t3 a{border-top:2px solid var(--ink);padding-top:24px}.t3 h3{font-size:27px;margin-bottom:8px}.t3 p{color:var(--mu);margin-bottom:22px}
+.ow{background:var(--ink);color:#fff;display:grid;grid-template-columns:1fr 1fr}.ow>div{padding:104px 72px;align-self:center}.ow>img{height:100%;min-height:720px;object-position:50% 60%}.ow p{text-wrap:balance;color:#ffffffb8;margin:18px 0 40px;font-size:18px;max-width:470px}.ow ol{list-style:none;padding:0;margin:0 0 44px}.ow li{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-top:1px solid #ffffff2b}.ow li>b{font-weight:500;color:#ffffff8c}.ow li strong{display:block;font-weight:600;font-size:18px;margin-bottom:3px}.ow li span{color:#ffffffb8}
+.qa{display:grid;grid-template-columns:5fr 7fr;gap:72px;padding-top:104px;padding-bottom:104px}.q{border-top:1px solid var(--ln);padding:24px 0}.q:last-child{border-bottom:1px solid var(--ln)}.q b{display:block;font-weight:600;font-size:18px;margin-bottom:6px}.q p{color:var(--mu);max-width:640px}
+footer{background:var(--ink);color:#fff;padding-top:88px;padding-bottom:40px}.c1{display:grid;grid-template-columns:1fr auto;align-items:end;padding-bottom:64px}.c1 p{font-size:18px;color:#ffffffb8;margin-top:14px}.c1 .bs{display:flex;gap:12px}.btn.o{background:none;border:1px solid #ffffff66;color:#fff}
+.c2{display:grid;grid-template-columns:120px 1fr 1.35fr;gap:56px;padding:44px 0;border-top:1px solid #ffffff2b;border-bottom:1px solid #ffffff2b;color:#ffffffb8;font-size:15px}.c2 img{width:120px;height:120px;border-radius:8px;background:#fff;padding:7px}.qr span{display:block;font-size:13px;margin-top:8px;white-space:nowrap}.c2 b{display:block;color:#fff;font-weight:600;font-size:17px;margin-bottom:6px}.ds{font-size:13px;color:#ffffff99;padding-top:26px;max-width:900px}
+button,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #4c8dff;outline-offset:3px}
+.btn{border:0}.btn:hover{background:#34322c}.btn.w:hover{background:#ebe8e0}.btn.o:hover{background:#ffffff1a}.lk:hover,.ft button:hover,.em .ln:hover{opacity:.65}[hidden]{display:none!important}
+header{position:fixed;z-index:10;transition:background .2s,height .2s}header.st{background:var(--ink);height:76px}.hm{display:flex;align-items:center;gap:14px}
+nav a{padding:12px 0;border-bottom:2px solid #fff0;white-space:nowrap}nav a:hover{border-color:#ffffff73}nav a.on{border-color:#fff}
+.tb button{flex:1;padding:11px 0;border-radius:6px;font-weight:600;font-size:15px;color:var(--mu)}
+.f{position:relative;display:block;padding:0}.f small{position:absolute;left:22px;top:3px;pointer-events:none}.f select{appearance:none;-webkit-appearance:none;border:0;background:none;width:100%;height:52px;padding:20px 44px 0 22px;font-weight:600;font-size:16px;text-overflow:ellipsis;cursor:pointer}.f select:disabled{color:var(--mu);opacity:1;font-weight:400;cursor:default}.f svg{position:absolute;right:20px;top:18px;pointer-events:none}
+.lk{background:none;padding:0 0 3px;border:0;border-bottom:1px solid var(--ink)}.cd{cursor:pointer;transition:box-shadow .2s}.cd:hover{box-shadow:0 14px 40px #1615121f}.ft button{font-size:15px;font-weight:600;color:var(--ink);padding:10px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.so{display:flex;align-items:center;gap:24px;margin-bottom:28px;flex-wrap:wrap}.so p{font-weight:600;font-size:18px}.so label{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mu)}.so select{height:44px;border:1px solid var(--ln);border-radius:8px;padding:0 12px;background:#fff;color:var(--ink);font-weight:600;font-size:16px}
+.em{grid-column:1/-1;border:1px solid var(--ln);border-radius:12px;padding:56px 32px;text-align:center}.em h3{font-size:25px;margin-bottom:8px}.em p{color:var(--mu);margin:0 auto 24px;max-width:480px}.em .btn{margin:4px}.em .ln{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.t3 button{display:block;text-align:left;border-top:2px solid var(--ink);padding:24px 0 0;width:100%}.t3 button:hover .lk{opacity:.65}
+.sub .hero{height:auto;padding:136px 72px 44px}.sub .hero .im:first-child{top:0;height:100%;object-position:50% 20%}.sub .hero .im+.im,.sub .hero:after{display:none}.sub .hero:before{background:#0a122273}.sub .tt{position:relative;left:0;top:0}.sub .tt h1{font-size:54px;white-space:normal}.sub .tt p{margin-top:10px;font-size:18px}
+.sub .sr{position:relative;left:0;right:0;bottom:0;margin-top:32px;grid-template-columns:236px 1fr 1fr 1fr;box-shadow:none}.sub .sr .btn{display:none}.sub .li{padding-top:52px}.pg{display:none}
+.sub .ow h2,.sub .ow h2+p,.sub .qa h2,.sub .li .hd{display:none}.sub .ow ol{margin-top:0}.sub .qa{grid-template-columns:minmax(0,860px);padding-top:64px}
+.pc footer{background:#fff;color:var(--ink);padding-top:64px}.pc footer h2{display:none}.pc .c1{display:block;border:0;padding-bottom:52px}.pc .c1 p{color:var(--mu);margin:0 0 26px}.pc .c1 .btn.w{background:var(--ink);color:#fff}.pc .btn.o{color:var(--ink);border-color:var(--ink)}.pc .btn.o:hover{background:var(--pa)}.pc .c2{color:var(--mu);border-color:var(--ln);grid-template-columns:172px 1fr 1.35fr}.pc .c2 b{color:var(--ink)}.pc .c2 img{width:172px;height:172px;border:1px solid var(--ln)}.pc .ds{color:var(--mu)}
+@media(prefers-reduced-motion:no-preference){.fd{animation:fd .28s ease-out}@keyframes fd{from{opacity:.25}}}
+.mn{display:none;position:fixed;inset:0;z-index:20;background:var(--ink);color:#fff;padding:17px 20px;flex-direction:column;overflow:auto}.mn.on{display:flex}.mn .x{align-self:flex-end;width:46px;height:46px;border-radius:8px;background:#fff;color:var(--ink);display:grid;place-items:center;flex:none}.mn a:not(.btn){font:600 30px/1.2 PF,Georgia,serif;padding:16px 0;border-bottom:1px solid #ffffff2b}.mn a.on{color:#ffffff8c}.mn .btn{margin-top:28px;flex:none}
+.md{display:none;position:fixed;inset:0;z-index:30;background:#100f0db8;overflow:auto;padding:40px 24px}.md.on{display:block}.bx{background:#fff;border-radius:14px;max-width:1080px;margin:0 auto;overflow:hidden}.bk{height:60px;padding:0 24px;font-weight:600;display:flex;align-items:center;gap:8px}.bk:hover{opacity:.65}.bx>img{height:440px}.bi{display:grid;grid-template-columns:1fr 320px;gap:56px;padding:36px 40px 40px}.bi h2{font-size:38px;margin:14px 0 4px}.bi .lo{color:var(--mu)}.bi .tg{position:static}.bi .tg span{background:var(--pa)}.bi .tg .s{background:var(--ink)}.bi dl{margin-top:26px}.bi dl div{display:grid;grid-template-columns:190px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--ln)}.hl{margin-top:22px;background:var(--pa);border-radius:8px;padding:16px 18px}.hl b{display:block;font-weight:600}.sd .pr{border:0;padding:0 0 12px;font-size:31px}.sd .btn{width:100%;margin-top:12px}.sd .btn.l{background:#fff;color:var(--ink);border:1px solid var(--ink)}.sd .btn.l:hover{background:var(--pa)}.sd p{font-size:14px;color:var(--mu);margin-top:18px}.sd .bk{padding:0;margin-top:8px}
+.mb{display:none}
+@media(max-width:1240px){.p{padding-left:40px;padding-right:40px}nav{gap:24px;margin-right:12px}.tt{left:40px}.tt h1{font-size:60px}.sr{left:40px;right:40px;grid-template-columns:150px 1fr 1fr 1fr auto}.f small{left:16px}.f select{padding-left:16px;padding-right:32px}.f svg{right:10px}.ow>div{padding:80px 40px}.sub .hero{padding-left:40px;padding-right:40px}.g3{gap:20px}}
+@media(min-width:981px){body:not(.sub) .hero{height:clamp(700px,100vh,900px)}}@media(max-width:1080px){.tt h1{font-size:54px}}
+@media(max-width:980px){.mb{display:inline}nav,header>.btn{display:none}.menu{display:grid;place-items:center;width:46px;height:46px;border-radius:8px;background:#fff;color:var(--ink);margin-left:auto}.sr{grid-template-columns:1fr 1fr 1fr}.tb{margin:0 0 12px;grid-column:1/3}.sr .btn{grid-row:1;grid-column:3;margin:0 0 12px 12px}.sub .sr{grid-template-columns:1fr 1fr 1fr}.sub .tb{grid-column:1/4;margin-right:0}.sr .tb+.f{border-left:0}.g3{grid-template-columns:1fr 1fr}.cr{grid-template-columns:1fr 1fr}.cr div{padding:20px 20px 20px 0}.cr div+div{border:0;padding-left:0}.qa{grid-template-columns:1fr;gap:32px}.bi{grid-template-columns:1fr;gap:32px}.c2,.pc .c2{gap:32px}}
+@media(max-width:760px){.p{padding-left:20px;padding-right:20px}h2{font-size:34px}header{height:80px}
+.hero{height:1010px;background:var(--ink)}.hero:after{content:'';position:absolute;left:0;right:0;top:630px;bottom:0;z-index:1;background:linear-gradient(#16151200,#161512 170px)}.hero .im{top:202px;height:600px;object-position:33% 100%}.hero .im:first-child{height:802px;object-position:33% 0}.tt{left:20px;right:20px;top:98px}.mb{display:inline!important}.tt h1{font-size:38px}.tt p{font-size:17px;margin-top:14px}
+.sr{left:12px;right:12px;bottom:12px;grid-template-columns:1fr;padding:12px}.tb{margin:0 0 4px}.tb,.sub .tb{grid-column:auto}.sr .btn{grid-row:auto;grid-column:auto;margin:12px 0 0}.f{border:0;border-bottom:1px solid var(--ln)}.f small{left:8px;top:8px}.f select{height:62px;padding:22px 36px 0 8px}.f svg{right:8px;top:22px}
+.sub .hero{padding:104px 20px 24px}.sub .tt{right:0}.sub .tt h1{font-size:38px}.sub .tt p{font-size:17px}.sub .sr{grid-template-columns:1fr;margin-top:22px}.sub .f:last-of-type{border:0}.sub .li{padding-top:32px}.sub .qa{padding-top:36px}.so{gap:14px;margin-bottom:20px}.so label{margin:0;width:100%}.so select{flex:1}
+.md{padding:0}.bx{border-radius:0;min-height:100%}.bx>img{height:270px}.bk{padding:0 20px}.bi{padding:24px 20px 32px}.bi h2{font-size:31px}.bi dl div{grid-template-columns:130px 1fr;font-size:15px}.pc footer{padding-top:40px}
+.cr{grid-template-columns:1fr 1fr;padding-top:12px;padding-bottom:12px}.cr div{padding:16px 14px 16px 0}.cr div+div{border:0;padding-left:0}.cr b{font-size:16px;display:block;line-height:1.35}
+.li,.ty,.qa{padding-top:68px;padding-bottom:68px}.hd{display:block;margin-bottom:28px}.lk{display:inline-block;margin-top:14px}.so .lk{margin:0}.g3{grid-template-columns:1fr;gap:20px}.ph img{height:250px}.pr small:empty{display:none}.ty h2{margin-bottom:28px}.t3{grid-template-columns:1fr;gap:32px}.t3 p{margin-bottom:14px}
+.ow{grid-template-columns:1fr}.ow>div{padding:68px 20px}.ow>img{min-height:0;height:380px}.qa{grid-template-columns:1fr;gap:28px}footer{padding-top:68px}.c1{grid-template-columns:1fr;gap:28px;padding-bottom:44px}.c1 .bs{flex-direction:column}.c2,.pc .c2{grid-template-columns:1fr;gap:26px;padding:36px 0}.qr{display:none}}
+</style></head><body><svg style="display:none"><symbol id="s" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m20 20-4-4"/></symbol><symbol id="d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="c" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="b" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol><symbol id="m" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol></svg>
+<section class="hero"><img class="im" src="sky.jpg" alt=""><img class="im" src="cut.webp" alt="Illustration of a modern factory at dusk">
+<header class="p"><a class="hm" href="#home" aria-label="Vincent Teo, home page"><img src="logo.png" alt=""><span class="nm">Vincent Teo<small>Real Estate Negotiator · REN 52442</small></span></a><nav><a href="#listings">Listings</a><a href="#owners">Property owners</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><a class="btn w" data-wa>WhatsApp 012-248 9686</a><button class="menu" id="mo" aria-label="Open menu"><svg><use href="#m"/></svg></button></header>
+<div class="tt"><h1 id="h1">Where Industry <br class="mb">Meets Opportunity</h1><p id="h2">We connect property owners, businesses, and investors with the industrial spaces and land built for their next chapter.</p></div>
+<form class="sr" id="sf" data-s="home listings"><div class="tb"><button type="button" data-k="" id="ka">All</button><button type="button" data-k="sale">Buy</button><button type="button" data-k="rent">Rent</button></div><label class="f"><small>Location</small><select id="loc"></select><svg><use href="#d"/></svg></label><label class="f"><small>Property type</small><select id="typ"><option value="">All types</option><option>Industrial</option><option>Commercial</option><option>Land</option></select><svg><use href="#d"/></svg></label><label class="f"><small>Price range</small><select id="prc"></select><svg><use href="#d"/></svg></label><button class="btn"><svg><use href="#s"/></svg>Search</button></form></section>
+<section class="p cr" data-s="home"><div><small>Negotiator registration</small><b>REN 52442</b></div><div><small>Agency</small><b>Esprit Estate Agent Sdn Bhd</b></div><div><small>Firm registration</small><b>E(1) 1448</b></div><div><small>Coverage</small><b>Klang Valley</b></div></section>
+<section class="p li" data-s="home listings"><div class="hd"><h2>Property listings</h2><a class="lk" href="#listings">View all listings</a></div>
+<div class="so" id="so"><p id="cnt" role="status"></p><button class="lk" id="clr">Clear search</button><label id="sl">Sort by <select id="srt"><option value="new">Newest</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option></select></label></div><div class="g3" id="grid"></div></section>
+<section class="p ty" data-s="home"><h2>Property types</h2><div class="t3"><button data-t="Industrial"><h3>Industrial</h3><p>Factories and warehouses</p><span class="lk">View industrial</span></button><button data-t="Commercial"><h3>Commercial</h3><p>Shops and offices</p><span class="lk">View commercial</span></button><button data-t="Land"><h3>Land</h3><p>Industrial, commercial and agricultural land</p><span class="lk">View land</span></button></div></section>
+<section class="ow" data-s="home owners"><div><h2>For property owners</h2><p>Sell or rent out your factory, warehouse, shop, office or land.</p><ol><li><b>1</b><div><strong>Property details</strong><span>Provide the address, size and asking price.</span></div></li><li><b>2</b><div><strong>Pricing advice</strong><span>Based on recent transactions in the area.</span></div></li><li><b>3</b><div><strong>Marketing</strong><span>Photography, a property fact sheet and introductions to buyers and tenants.</span></div></li></ol><a class="btn w" id="lst">List a property</a></div><img src="own.jpg" alt="Illustration of a factory entrance at dusk"></section>
+<section class="p qa" data-s="home faq"><h2>Frequently asked questions</h2><div><div class="q"><b>How do I arrange a viewing?</b><p>Send the listing number and your preferred date by WhatsApp. The viewing is confirmed once the owner agrees to the time.</p></div><div class="q"><b>Why is the full address not shown?</b><p>The full address is withheld to protect the owner's privacy. It is provided to qualified buyers and tenants on enquiry.</p></div><div class="q"><b>What if no listing meets my requirements?</b><p>Send your preferred location, size, power supply and budget. You will be contacted when a suitable property becomes available.</p></div></div></section>
+<footer class="p"><div class="c1"><div><h2>Contact</h2><p>For viewings, listings and property enquiries, contact Vincent Teo by WhatsApp or phone.</p></div><div class="bs"><a class="btn w" data-wa>WhatsApp</a><a class="btn o" href="tel:+60122489686">Call 012-248 9686</a></div></div><div class="c2"><div class="qr"><img src="wa-qr.png" alt="WhatsApp QR code"><span>Scan to WhatsApp</span></div><div><b>Vincent Teo</b>Real Estate Negotiator<br>REN 52442<br>012-248 9686</div><div><b>Esprit Estate Agent Sdn Bhd</b>(1036697-P) · E(1) 1448<br>No. 1 Jalan Pengguasa U1/53A, Temasya Glenmarie, 40150&nbsp;Shah&nbsp;Alam<br>03-5569 2778</div></div><p class="ds">All information is for reference only and is subject to availability, change and contract. Prices and sizes are approximate. The building shown at dusk is an illustration, not a listed property.</p></footer>
+<div class="mn" id="mn" role="dialog" aria-modal="true" aria-label="Menu"><button class="x" id="mc" aria-label="Close menu"><svg><use href="#c"/></svg></button><a href="#home">Home</a><a href="#listings">Listings</a><a href="#owners">Property owners</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a class="btn w" data-wa>WhatsApp 012-248 9686</a></div>
+<div class="md" id="md" role="dialog" aria-modal="true" aria-label="Listing details"><div class="bx" id="bx"></div></div>
+<script src="data.js?v=1798616566616"></script>
 <script>
-const DATA=window.SITE_DATA||[];
-const PH=window.SITE_PH||{};
-const img=p=>PH[p]||'photos/'+p+'.jpg';
-const PHONE='60122489686';
-const wa=t=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(t);
-const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const rm=n=>n>=1e6?'RM '+String(+(n/1e6).toFixed(2))+' mil':'RM '+Number(n).toLocaleString('en-MY');
+{
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)],L=window.SITE_DATA||[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const wa=t=>'https://wa.me/60122489686?text='+encodeURIComponent(t);
 const n0=n=>Number(n).toLocaleString('en-MY');
-const isSale=l=>/sale/i.test(l.kind), isRent=l=>/rent/i.test(l.kind);
-const kindTxt=l=>isSale(l)&&isRent(l)?['For Sale','For Rent']:isSale(l)?['For Sale']:['For Rent'];
-const fact=(l,k)=>{const f=l.facts.find(x=>x[0]===k);return f?f[1]:''};
-let K='all';
-document.getElementById('owa').href=wa('Hi Vincent, I would like to sell / rent out my property. Address: ');
-document.getElementById('fwa').href=document.getElementById('cwa').href=wa('Hi Vincent, I saw your property listings. I am looking for: ');
-function stats(){
- if(!DATA.length){document.getElementById('stats').style.display='none';document.getElementById('bar').style.display='none';return}
- const s=DATA.filter(isSale).length,r=DATA.filter(isRent).length;
- document.getElementById('stats').innerHTML=`<div><b>${DATA.length}</b><span>listings</span></div><div><b>${s}</b><span>for sale</span></div><div><b>${r}</b><span>for rent</span></div>`;
-}
-function card(l,i){
- const price=isSale(l)&&l.price?`${rm(l.price)}`:'';
- const rent=isRent(l)&&l.rent?`<span style="white-space:nowrap">RM ${n0(l.rent)}<small> /month</small></span>`:'';
- return `<article class="card" data-i="${i}" tabindex="0">
-  <div class="cov" style="background-image:url('${img(l.photo)}')"><div class="bdg">${kindTxt(l).map(k=>`<span>${k}</span>`).join('')}${l.sample?'<span class="s">Sample</span>':''}</div></div>
-  <div class="cb">
-   <div class="pr">${price}${price&&rent?' <small>·</small> ':''}${rent}</div>
-   <div class="tt">${esc(l.title)}</div>
-   <div class="specs">
-    ${[['Tenure',fact(l,'Tenure').replace(/^Leasehold, expires (\d+).*/,'Leasehold to $1')],['Land',l.land?n0(l.land)+' sf':''],['Built-up',l.bu?n0(l.bu)+' sf':''],['Power',fact(l,'Power Supply')],['Ceiling',fact(l,'Ceiling Height').replace(/^Approximately /,'About ')],['Location',l.loc]].filter(r=>r[1]).map(r=>`<div>${r[0]} <b>${esc(r[1])}</b></div>`).join('')}
-   </div>
-   <div class="vw">See full details</div>
-   <div class="id"><span>Listing ID</span><span>${esc(l.id)}</span></div>
-  </div></article>`;
-}
+const sale=l=>/sale/i.test(l.kind)&&l.price>0,rent=l=>/rent/i.test(l.kind)&&l.rent>0;
+const fact=(l,k)=>(l.facts.find(f=>f[0]===k)||[])[1]||'';
+const nice=s=>{s=(s||'Property').replace(/Cluster Semi-Detached/i,'Cluster').replace(/Semi-D\b/i,'Semi-detached').toLowerCase();return s[0].toUpperCase()+s.slice(1)};
+const name=l=>nice(fact(l,'Property')||l.title);
+const type=l=>{const t=(fact(l,'Property')+' '+l.title).toLowerCase();return /factory|warehouse|industrial building/.test(t)?'Industrial':/land/.test(t)?'Land':'Commercial'};
+const tidy=v=>v.replace(/RM(?=\d)/g,'RM ').replace(/\/sf\b/g,' per sq ft').replace(/(\d) amp\b/i,'$1 Amp');
+const tags=l=>`<div class="tg"><span>${sale(l)&&rent(l)?'For sale or rent':sale(l)?'For sale':'For rent'}</span>${l.sample?'<span class="s">Sample</span>':''}</div>`;
+const price=l=>sale(l)?`RM ${n0(l.price)}<small>${rent(l)?'or RM '+n0(l.rent)+' per month':''}</small>`:rent(l)?`RM ${n0(l.rent)}<small>per month</small>`:'Price on enquiry<small></small>';
+const pic=l=>l.photo?`<img src="photos/${esc(l.photo)}.jpg" alt="${esc(name(l))}, ${esc(l.loc)}">`:'';
+const R={'':[['Choose Buy or Rent',0,1e12]],sale:[['Any price',0,1e12],['Up to RM 3 million',0,3e6],['RM 3 to 5 million',3e6,5e6],['RM 5 to 10 million',5e6,1e7],['Above RM 10 million',1e7,1e12]],rent:[['Any price',0,1e12],['Up to RM 10,000 a month',0,1e4],['RM 10,000 to 20,000 a month',1e4,2e4],['RM 20,000 to 30,000 a month',2e4,3e4],['Above RM 30,000 a month',3e4,1e12]]};
+const PAGES={home:[$('h1').innerHTML,$('h2').textContent],
+ listings:['Property listings','Factories, warehouses, shops, offices and land for sale and rent.'],
+ owners:['For property owners','Sell or rent out your factory, warehouse, shop, office or land.'],
+ faq:['Frequently asked questions','Viewings, addresses and property requirements.'],
+ contact:['Contact','Vincent Teo, Real Estate Negotiator, REN 52442']};
+
+/* search */
+let tab='sale';
+$('loc').innerHTML='<option value="">All locations</option>'+[...new Set(L.map(l=>l.loc))].sort().map(x=>`<option>${esc(x)}</option>`).join('');
+function setTab(k){tab=k;all('[data-k]').forEach(b=>{b.classList.toggle('on',b.dataset.k===k);b.setAttribute('aria-pressed',b.dataset.k===k)});$('prc').innerHTML=R[k].map((r,i)=>`<option value="${i}">${r[0]}</option>`).join('');$('prc').disabled=!k}
+function reset(k){$('loc').value='';$('typ').value='';setTab(k)}
+function card(l){
+ const rows=[['Land area',l.land?n0(l.land)+' sq ft':''],['Built-up area',l.bu?n0(l.bu)+' sq ft':''],['Tenure',fact(l,'Tenure').replace(/^Leasehold, expires (\d+).*/,'Leasehold to $1')],['Power supply',tidy(fact(l,'Power Supply'))]].filter(r=>r[1]).slice(0,3);
+ return `<article class="cd" data-id="${esc(l.id)}"><div class="ph">${pic(l)}${tags(l)}</div><div class="bd"><h3>${esc(name(l))}</h3><div class="lo">${esc(l.loc)}</div><dl>${rows.map(r=>`<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl><div class="pr">${price(l)}</div><div class="ft"><span>${esc(l.id)}</span><button aria-label="View details of ${esc(l.id)}">View details</button></div></div></article>`}
+/* home page: real listings before samples, newest first */
+const first=(a,b)=>(a.sample?1:0)-(b.sample?1:0)||(a.sample?a.loc.localeCompare(b.loc)||a.id.localeCompare(b.id):(b.d||'').localeCompare(a.d||''));
 function render(){
- let a=DATA.map((l,i)=>[l,i]).filter(([l])=>K==='all'||(K==='sale'?isSale(l):isRent(l)));
- const s=document.getElementById('sort').value,val=l=>K!=='rent'&&isSale(l)&&l.price?l.price:(l.rent||0)*200;
- if(s==='plo')a.sort((x,y)=>val(x[0])-val(y[0]));
- if(s==='phi')a.sort((x,y)=>val(y[0])-val(x[0]));
- if(s==='land')a.sort((x,y)=>y[0].land-x[0].land);
- if(s==='new')a.sort((x,y)=>(y[0].d||'').localeCompare(x[0].d||'')||y[0].id.localeCompare(x[0].id));
- document.getElementById('cnt').textContent=a.length+' listing'+(a.length==1?'':'s');
- document.getElementById('grid').innerHTML=a.length?a.map(([l,i])=>card(l,i)).join(''):'<div class="empty">New listings are on the way. Tell me what you need on WhatsApp and I\'ll match you first.</div>';
+ let a=L.slice().sort(first),ask='',none='New listings coming soon';const q=page==='listings';
+ $('so').hidden=!q;
+ if(q){
+  const k=tab,loc=$('loc').value,t=$('typ').value,r=R[k][+$('prc').value],pr=r[1]+r[2]!==1e12,on=!!(k||loc||t);
+  const val=l=>k==='rent'?l.rent:k==='sale'?l.price:sale(l)?l.price:l.rent;
+  a=a.filter(l=>(!k||(k==='sale'?sale(l):rent(l)))&&(!loc||l.loc===loc)&&(!t||type(l)===t)&&(!pr||(val(l)>r[1]||!r[1])&&val(l)<=r[2]));
+  const s=$('srt').value;a.sort(s==='new'?(x,y)=>(y.d||'').localeCompare(x.d||'')||x.id.localeCompare(y.id):(x,y)=>(k?0:(sale(y)?1:0)-(sale(x)?1:0))||(val(x)-val(y))*(s==='lo'?1:-1));
+  $('cnt').textContent=[a.length||'No',t.toLowerCase(),a.length===1?'listing':'listings',k==='sale'?'for sale':k==='rent'?'for rent':'',loc?'in '+loc:''].filter(Boolean).join(' ');
+  $('clr').hidden=!on;$('sl').hidden=a.length<2;if(on)none='No matching listings';
+  ask='Hello Vincent, I am looking for '+(t?t.toLowerCase()+' ':'')+'property'+(k==='rent'?' to rent':k==='sale'?' to buy':'')+(loc?' in '+loc:'')+(pr?', '+r[0]:'')+'. Size needed: ';
+ }else a=a.slice(0,3);
+ $('grid').innerHTML=a.length?a.map(card).join(''):`<div class="em"><h3>${none}</h3><p>Send your requirements by WhatsApp. You will be contacted when a suitable property becomes available.</p><a class="btn" target="_blank" rel="noopener" href="${esc(wa(ask||'Hello Vincent, I am looking for a property. Location, size and budget: '))}">Send requirements</a></div>`;
 }
-function open_(i){
- const l=DATA[i];
- document.getElementById('mbox').innerHTML=`<button class="x" onclick="closeM()">‹ Back to listings</button>
-  <div class="cov" style="background-image:url('${img(l.photo)}')"><div class="bdg">${kindTxt(l).map(k=>`<span>${k}</span>`).join('')}${l.sample?'<span class="s">Sample</span>':''}</div></div>
-  <div class="mb"><div style="color:var(--mut);font-size:15px">${esc(l.id)}${l.loc?' · '+esc(l.loc):''}</div>
-  <h2>${esc(l.title)}</h2>
-  <table>${l.facts.map(f=>`<tr><td>${esc(f[0])}</td><td>${esc(f[1])}</td></tr>`).join('')}</table>
-  ${l.hl?`<div class="hl">${esc(l.hl)}</div>`:''}
-  <div class="mact"><a class="btn wa" target="_blank" rel="noopener" href="${wa('Hi Vincent, I am interested in listing '+l.id+'. Please share more details.')}">WhatsApp about ${esc(l.id)}</a><a class="btn ln" href="tel:+60122489686">Call 012-248 9686</a><button class="btn" style="background:var(--in);color:var(--ink)" onclick="closeM()">‹ Back to listings</button></div>
-  <div style="font-size:14px;color:var(--mut);margin-top:14px">Vincent Teo · REN 52442 · Esprit Estate Agent Sdn Bhd · E(1) 1448</div>
-  </div>`;
- document.getElementById('modal').classList.add('on');document.body.style.overflow='hidden';
+
+/* pages: #home #listings #owners #faq #contact, and #<listing number> opens that listing over the page */
+let page='',click=false,own=0,back=0;const pos={};history.scrollRestoration='manual';
+let kept=null; /* the search on the Listings page, kept for the browser's Back */
+function setPage(p,top){
+ if(page==='listings')kept=['loc','typ','prc'].map(i=>$(i).value).concat(tab);
+ if(p==='home')reset('sale');
+ if(p==='listings'&&!top){reset(kept?kept[3]:'');if(kept)['loc','typ','prc'].forEach((i,n)=>$(i).value=kept[n])}
+ if(page)pos[page]=back;page=p;
+ $('h1').innerHTML=PAGES[p][0];$('h2').textContent=PAGES[p][1];
+ document.body.className=(p==='home'?'':'sub')+(p==='contact'?' pc':'');
+ all('[data-s]').forEach(e=>e.hidden=!e.dataset.s.split(' ').includes(p));$('ka').hidden=p!=='listings';
+ all('nav a,#mn a:not(.btn)').forEach(a=>{const on=a.hash==='#'+p;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ document.title=(p==='home'?'':PAGES[p][0]+' | ')+'Vincent Teo | Commercial and industrial real estate';
+ render();document.body.classList.remove('fd');void document.body.offsetWidth;document.body.classList.add('fd');
+ scrollTo(0,top?0:pos[p]||0);solid()}
+const open=()=>$('md').classList.contains('on');
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1)),l=L.find(x=>x.id===h),p=PAGES[h]?h:'home',c=click;click=false;if($('mn').classList.contains('on')){$('mn').classList.remove('on');document.body.style.overflow=''}
+ if(l){if(!page){reset('');setPage('listings',true)}if(!open())back=scrollY;return show(l)}
+ if(open()){$('md').classList.remove('on');document.body.style.overflow='';if(p===page)return scrollTo(0,back)}else back=scrollY;
+ if(p===page){if(c)scrollTo(0,0);return}
+ setPage(p,c)}
+const go=p=>{click=true;if(location.hash==='#'+p)route();else location.hash=p};
+function show(l){
+ const bk='<button class="bk" data-x><svg><use href="#b"/></svg>Back</button>';
+ $('bx').innerHTML=`${bk}${pic(l)}<div class="bi"><div>${tags(l)}<h2>${esc(name(l))}</h2><div class="lo">${esc(l.loc)} · ${esc(l.id)}</div><dl>${l.facts.filter(f=>f[0]!=='Property').map(f=>`<div><dt>${esc(nice(f[0]).replace('Total built','Built'))}</dt><dd>${esc(tidy(f[1]))}</dd></div>`).join('')}</dl>${l.hl?`<div class="hl"><b>Highlights</b>${esc(l.hl.replace(/^Sample: /,'').replace(/(\d) ?A\b/g,'$1 Amp').replace(/(\d) ?ft\b/g,'$1 ft').replace(/\b(\d)(\d{3}) Amp/g,'$1,$2 Amp').replace(/semi-d\b/gi,'semi-detached').replace(/^./,c=>c.toUpperCase()))}</div>`:''}</div>
+ <div class="sd"><div class="pr">${price(l)}</div><a class="btn" target="_blank" rel="noopener" href="${esc(wa('Hello Vincent, I am interested in listing '+l.id+'. Please share more details.'))}">WhatsApp about this listing</a><a class="btn l" href="tel:+60122489686">Call 012-248 9686</a><p>Vincent Teo, REN 52442<br>Esprit Estate Agent Sdn Bhd, E(1) 1448</p>${bk}</div></div>`;
+ $('md').classList.add('on');$('md').scrollTop=0;document.body.style.overflow='hidden';$('bx').querySelector('button').focus({preventScroll:true})}
+const shut=()=>{if(own){history.back();setTimeout(()=>{if(open())location.hash=page},400)}else location.replace('#'+page)};
+const menu=o=>{$('mn').classList.toggle('on',o);document.body.style.overflow=o?'hidden':'';(o?$('mc'):$('mo')).focus({preventScroll:true})};
+const solid=()=>all('header')[0].classList.toggle('st',scrollY>24);
+
+all('[data-k]').forEach(b=>b.addEventListener('click',()=>{setTab(b.dataset.k);if(page==='listings')render()}));
+['loc','typ','prc'].forEach(i=>$(i).addEventListener('change',()=>{if(page==='listings')render()}));
+$('srt').addEventListener('change',render);
+$('sf').addEventListener('submit',e=>{e.preventDefault();go('listings')});
+all('[data-t]').forEach(b=>b.addEventListener('click',()=>{reset('');$('typ').value=b.dataset.t;go('listings')}));
+$('clr').addEventListener('click',()=>{reset('');render()});
+$('grid').addEventListener('click',e=>{const c=e.target.closest('.cd');if(c){own=1;location.hash=c.dataset.id}});
+$('md').addEventListener('click',e=>{if(e.target===$('md')||e.target.closest('[data-x]'))shut()});
+$('mo').addEventListener('click',()=>menu(true));$('mc').addEventListener('click',()=>menu(false));
+all('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if($('mn').classList.contains('on'))menu(false);const p=a.hash.slice(1);if(p==='listings')reset('');go(p);if(p==='listings')render()}));
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if($('mn').classList.contains('on'))menu(false);else if(open())shut()});
+addEventListener('hashchange',route);addEventListener('scroll',solid,{passive:true});
+all('[data-wa]').forEach(a=>Object.assign(a,{href:wa('Hello Vincent, I would like to enquire about a property.'),target:'_blank',rel:'noopener'}));
+Object.assign($('lst'),{href:wa('Hello Vincent, I would like to list my property.\nAddress: \nSize: \nAsking price or rent: '),target:'_blank',rel:'noopener'});
+setTab('');route();
 }
-function closeM(){document.getElementById('modal').classList.remove('on');document.body.style.overflow=''}
-document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeM()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();if(e.key==='Enter'&&e.target.dataset.i)open_(+e.target.dataset.i)});
-document.getElementById('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open_(+c.dataset.i)});
-document.getElementById('bar').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;K=b.dataset.k;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));render()});
-document.getElementById('sort').addEventListener('change',render);
-document.getElementById('fav').href=document.querySelector('.hd img').src;
-stats();render();
-</script>
-</body>
-</html>
+</script></body></html>
